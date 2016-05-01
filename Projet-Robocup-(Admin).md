@@ -4,3 +4,4 @@ Le wiki de ce dépôt sert aussi de base de connaissance pour l'ensemble de l'é
 
 Un [tableau de bord](https://waffle.io/RoboCupULaval/Admin) des dépôts pertinents (StrategyIA, RULEngine, Admin) est maintenu sur waffle.io
 
+Ce dépôt contient comme fichier les procès-verbaux des scrum de l'équipe IA, ainsi que les contres rendus des rencontres avec les membres de Beenox qui soutiennent le projet.

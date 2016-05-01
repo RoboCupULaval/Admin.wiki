@@ -10,6 +10,6 @@ Comme éditeur de texte, [PyCharm](https://www.jetbrains.com/pycharm/download/#s
 
 Git est utilisé pour le versionnement du code source. Les interfaces graphiques font un excellent travail, cependant la documentation réfère aux commandes directement.
 
-GrSim est actuellement le simulateur du projet. En windows, une version précompilé est disponible. En Linux, il est recommandé de le compiler contre votre version distribution. La procédure est documenté.
+GrSim est actuellement le simulateur du projet. En windows, une version précompilé [est disponible](https://github.com/roboime/grSim/downloads). En Linux, il est recommandé de le compiler contre votre version distribution. La procédure est documenté.
 
-(TODO: pointer vers le binaire de windows, ajouter page pour compilation en Linux de grSim)
+(TODO: ajouter page pour compilation en Linux de grSim)

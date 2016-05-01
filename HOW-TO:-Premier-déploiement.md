@@ -13,3 +13,12 @@ Git est utilisé pour le versionnement du code source. Les interfaces graphiques
 GrSim est actuellement le simulateur du projet. En windows, une version précompilé [est disponible](https://github.com/roboime/grSim/downloads). En Linux, il est recommandé de le compiler contre votre version distribution. La procédure est documenté.
 
 (TODO: ajouter page pour compilation en Linux de grSim)
+
+# Organisation des dépôts
+
+Le projet utilise ces dépôts:
+
+* StrategyIA
+* RULEngine
+* grSim
+* Admin

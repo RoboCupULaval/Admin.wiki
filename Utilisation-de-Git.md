@@ -1,23 +1,23 @@
-Git et github fournissent plusieurs outils intéressant pour la gestion, la maintenance et la distribution du code source du projet.
+Git et github fournissent plusieurs outils intéressants pour la gestion, la maintenance et la distribution du code source du projet.
 
 L'équipe de développement de l'intelligence artificielle utilise un processus de travail commun sur github:
 fork - pull request - merge.
 
-Le processus est expliqué et démontré et plusieurs commentaires pertinents ajoutés pour faciliter la plupart des cas de travaux.
+Le processus est expliqué et démontré, de plus plusieurs commentaires pertinents ajoutés pour faciliter la plupart des cas de travaux.
 
 # Base: versionnement et gestion du code source
 
-_Si vous êtes familier avec le concept de versionnement et de son utilité, vous pouvez sauter cette section._
+_Si vous êtes introduit avec le concept de versionnement et de son utilité, vous pouvez sauter cette section._
 
-Les programmeurs font faces à deux problématiques récurrente lors du développement?
+Les programmeurs font face à deux problématiques récurrentes lors du développement.
 Comment modifier leur code source sans risquer de perdre des fonctionnalités et ne pas introduire de nouveaux bogues?
 Comment partager ce code rapidement et efficacement avec les autres membres de l'équipe de développement?
-Git et d'autres logiciels de la même famille (e.g: mercurial ou svn) s'attaque à ces problèmes.
-Le programmeur peut utiliser git pour prendre un instantanée d'un ou plusieurs des fichiers de code sources et les sauvegarder dans une révision (commit). 
+Git et d'autres logiciels de la même famille (e.g: mercurial ou svn) s'attaquent à ces problèmes.
+Le programmeur peut utiliser git pour prendre un instantané d'un ou plusieurs des fichiers de code sources et les sauvegarder dans une révision (commit). 
 
 À partir de ce moment, il peut aussi partager ces révisions avec d'autres personnes. Les révisions existent dans un dépôt (repository) et plusieurs commandes git gèrent le transfert de révisions entre dépôts.
-De plus git, fait un suivit de l'historique des révisions. Elles se suivent logiquement dans le temps sous la forme d'un arbre: un tronc commun et des branches qui divergent. Chaque révision possède un ou plusieurs ancêtres.
-À l'aide de ces notions, un programmeur peut rapidement tester une nouvelle fonctionnalité ou une nouvelle approche et revenir en arrière si elle entraine des problèmes. Ceci permet aussi aux autres membres de l'équipe de continuer le développement de leur côté sans affecter le code source original.
+De plus, git, fait un suivi de l'historique des révisions. Elles se suivent logiquement dans le temps sous la forme d'un arbre: un tronc commun et des branches qui divergent. Chaque révision possède un ou plusieurs ancêtres.
+À l'aide de ces notions, un programmeur peut rapidement tester une nouvelle fonctionnalité ou une nouvelle approche et revenir en arrière si elle entraîne des problèmes. Ceci permet aussi aux autres membres de l'équipe de continuer le développement de leur côté sans affecter le code source original.
 
 # Base: Commandes essentielles de git
 
@@ -36,7 +36,7 @@ En général, une commande prend la forme: `git command -switch options ...`.
 
 * git commit -m "Log message"
 
-  Le message du journal sera affiché dans l'historique, voir la section sur le standard recommandé pour un message de journal.
+  Le message du journal sera affiché dans l'historique, voire la section sur le standard recommandé pour un message de journal.
 
 * git fetch _remote_
 
@@ -60,11 +60,11 @@ En général, une commande prend la forme: `git command -switch options ...`.
 
 * git checkout _branch_|_ref_ -- _filename1_ _filename2_ ...
 
-  Récupère les fichiers décris après le _--_ de la branche ou de la référence indiqué.
+  Récupère les fichiers décrits après le _--_ de la branche ou de la référence indiquée.
 
 * git revert _ref_
 
-  Requiert un index propre et enregistre une révision qui défait les changements entre la révision actuelle et la révision visée: on retourne à la révision visée.
+  Requiers un index propre et enregistre une révision qui défait les changements entre la révision actuelle et la révision visée: on retourne à la révision visée.
 
 * git reset _path1_ _path2_ ...
 
@@ -74,22 +74,22 @@ Git possède beaucoup d'autres commandes et paramètres, l'aide est aisément ac
 
 # Index et références
 
-Une des particularités de git est l'existence de l'index (staging area). Git n'ajoute pas automatiquement les changements à un fichier suivit à la prochaine révision. Le programmeur est libre de choisir ce qu'il souhaite ajouter ou non. Avant que la révision soit enregistré, mais après que des changements soit ajouté à l'aide de git add ou git rm, ils sont dans l'index. Certaines commandes comme git reset travail actuellement sur l'index.
+Une des particularités de git est l'existence de l'index (staging area). Git n'ajoute pas automatiquement les changements à un fichier suivit à la prochaine révision. Le programmeur est libre de choisir ce qu'il souhaite ajouter ou non. Avant que la révision soit enregistrée, mais après que des changements soit ajouté à l'aide de git add ou git rm, ils sont dans l'index. Certaines commandes comme git reset travail actuellement sur l'index.
 
-Une autre notion intéressante est que pour git, les branches n'existent pas vraiment. Il s'agit de référence légère. Lorsqu'un nouveau commit est ajouté à une branche, la référence est déplacé de commit. 
+Une autre notion intéressante est que pour git, les branches n'existent pas vraiment. Il s'agit de référence légère. Lorsqu'un nouveau commit est ajouté à une branche, la référence est déplacée de commit. 
 
-Un commit peut-être identifié uniquement à l'aide de son hash. Celui-ci est visible dans les logs (git log) et seulement les quelques premiers caractères sont nécessaire (5 ou 6).
+Un commit peut-être identifié uniquement à l'aide de son hash. Celui-ci est visible dans les logs (git log) et seulement les quelques premiers caractères sont nécessaires (5 ou 6).
 
 Un autre type de référence est _HEAD_, la référence pointe sur la tête de la branche actuelle. Elle devient utile lorsqu'on la combine avec un marqueur: _HEAD~1_. Le **1** peut-être n'importe quel chiffre. Cette référence indique la révision précédente à la tête.
 
 # Branches et standard master/dev
 
-Les dépôts du projet à l'exception du dépôt d'Administration (Admin) respecte un standard assez simple.
+Les dépôts du projet à l'exception du dépôt d'Administration (Admin) respectent un standard assez simple.
 Deux branches servent de tronc au développement: **master** et **dev**.
 
 Elles représentent respectivement la version la plus stable du code et la version à jour du développement qui est stable: aucun bogue majeur ne devrait l'empêcher de fonctionner un minimum. 
 
-Il est recommandé de passer à la branche dev pour ajouter des fonctionnalités et avant de commencer le travail, de bifurquer une branche à partir de la tête de dev. Cette nouvelle branche pourra être travaillé sans crainte d'introduire des instabilités liées à vos développement. Une fois votre travail terminé, mettez à jour la branche dev, effectuer un merge de dev dans votre branche de développement et finalement, merge votre branche dans dev. Ce dernier merge devrait être un _fast forward_.
+Il est recommandé de passer à la branche dev pour ajouter des fonctionnalités et avant de commencer le travail, de bifurquer une branche à partir de la tête de dev. Cette nouvelle branche pourra être travaillée sans crainte d'introduire des instabilités liées à vos développement. Une fois votre travail terminé, mettez à jour la branche dev, effectuer un merge de dev dans votre branche de développement et finalement, merge votre branche dans dev. Ce dernier merge devrait être un _fast forward_.
 
 # Journal de travail
 
@@ -102,26 +102,26 @@ Les messages devraient respecter un standard assez simple.
 > > * Deuxième élément
 > > * ...
 
-Chaque ligne devrait faire moins de 72 caractères. Chaque élément devrait être une brève description d'un changement particulier. Employer un verbe d'action et une justification au besoin. En lisant le journal, un programmeur devrait comprendre ce que le commit a modifié et pourquoi si le changement n'est pas évident. Si des éléments majeurs sont ajoutés ou retirer, indiquer le clairement avec les mots clefs les plus logique possible.
-Si un algorithme fondamentale vient d'être retiré et qu'un un plus tard un programmeur cherche le commit où cet algorithme a été retiré, il appréciera grandement de pouvoir faire une recherche (e.g: grep) à travers les journaux de travail.
+Chaque ligne devrait faire moins de 72 caractères. Chaque élément devrait être une brève description d'un changement particulier. Employer un verbe d'action et une justification au besoin. En lisant le journal, un programmeur devrait comprendre ce que le commit a modifié et pourquoi si le changement n'est pas évident. Si des éléments majeurs sont ajoutés ou retirés, indiquez-le clairement avec les mots clefs les plus logiques possible.
+Si un algorithme fondamental vient d'être retiré et qu'un un plus tard un programmeur cherche le commit où cet algorithme a été retiré, il appréciera grandement de pouvoir faire une recherche (e.g: grep) à travers les journaux de travail.
 
 # Processus de travail: fork - pull request - merge
 
-L'équipe de développement emploi un processus commun et très bien supporté par github.
+L'équipe de développement emploie un processus commun et très bien supporté par github.
 
 * fork repository
 * pull request
 * merge
 
-À l'aide de github, fork le dépôt sur lequel vous avez besoin de travailler.
+À l'aide de GitHub, fork le dépôt sur lequel vous avez besoin de travailler.
 Clonez ce dépôt sur votre poste.
-Effectuer vos changements: créer une branche basé sur dev, ajouter la fonctionnalité, etc.
+Effectuer vos changements: créer une branche basée sur dev, ajouter la fonctionnalité, etc.
 Push les changements sur votre fork.
 De retour sur le dépôt d'origine, e.g: RoboCupULaval/StrategyIA, initialisé un pull request à l'aide de github.
-Votre pull request devrait visé la branche dev du dépôt d'origine et votre branche dev de votre fork.
+Votre pull request devrait viser la branche dev du dépôt d'origine et votre branche dev de votre fork.
 Un membre de l'équipe code-review pourra à ce moment réviser vos changements, suggérer des modifications et finalement accepter le changement et procéder au merge.
 
-L'objectif central du processus est de distribué le développement et d'éviter de devoir donner les accès en écriture à tous les membres et collaborateurs du projet. Ceci impose aussi une révision de code minimale.
+L'objectif central du processus est de distribuer le développement et d'éviter de devoir donner les accès en écriture à tous les membres et collaborateurs du projet. Ceci impose aussi une révision de code minimale.
 Lorsque vous travaillez sur votre fork, vous pouvez très bien demander de l'aide à un autre développeur.
 Il pourra alors ajouter votre dépôt comme un remote et aller chercher votre branche. S'il a besoin de modifier des éléments pour vous aider, il pourra à ce moment procéder à un pull request de son dépôt vers le vôtre.
 Ceci est possible puisque avec git, il n'y a pas un dépôt qui détient la vérité absolue.
@@ -138,6 +138,6 @@ Ce qui mettra à jour votre branche locale dev.
 
 # Support Waffle
 
-Par convention, lorsque vous merge un pull resquest pour fermer une issue, dans votre message de journal: close #issue. Ceci indiquera à waffle que l'issue est fermé et résolu à la satisfaction des développeurs. e.g: close #3 ...
+Par convention, lorsque vous merge un pull resquest pour fermer une issue, dans votre message de journal: close #issue. Ceci indiquera à waffle que l'issue est fermée et résolu à la satisfaction des développeurs. e.g: close #3 ...
 
-Aussi par convention, les branches de développement peuvent s'appeler simplement: #issue-shortname, e.g: #7-pathfinder. Puisque les numéros d'issues sont unique à travers un dépôt, vous devriez avoir des noms de branches unique et un peu significatif. Ceci donne de plus l'indication que de l'information utile est disponible sur le billet de l'issue dans le dépôt central. Si la branche est créée sur le dépôt central -- ce qui n'est pas recommandé, waffle assignera automatiquement l'issue de la catégorie _ready_ à la catégorie _in progress_. Autrement cette étape est effectuée manuellement pas un administrateur du dépôt.
+Aussi par convention, les branches de développement peuvent s'appeler simplement: #issue-shortname, e.g: #7-pathfinder. Puisque les numéros d'issues sont uniques à travers un dépôt, vous devriez avoir des noms de branches uniques et un peu significatifs. Ceci donne de plus l'indication que de l'information utile est disponible sur le billet de l'issue dans le dépôt central. Si la branche est créée sur le dépôt central -- ce qui n'est pas recommandé, waffle assignera automatiquement l'issue de la catégorie _ready_ à la catégorie _in progress_. Autrement cette étape est effectuée manuellement pas un administrateur du dépôt.

@@ -91,4 +91,53 @@ Elles représentent respectivement la version la plus stable du code et la versi
 
 Il est recommandé de passer à la branche dev pour ajouter des fonctionnalités et avant de commencer le travail, de bifurquer une branche à partir de la tête de dev. Cette nouvelle branche pourra être travaillé sans crainte d'introduire des instabilités liées à vos développement. Une fois votre travail terminé, mettez à jour la branche dev, effectuer un merge de dev dans votre branche de développement et finalement, merge votre branche dans dev. Ce dernier merge devrait être un _fast forward_.
 
+# Journal de travail
+
+Le journal de travail (log) représente l'ensemble des révisions, leur hash et les commentaires lors du commit.
+Les messages devraient respecter un standard assez simple.
+
+> > Résumé en 72 caractères ou moins
+
+> > * Premier élément ...
+> > * Deuxième élément
+> > * ...
+
+Chaque ligne devrait faire moins de 72 caractères. Chaque élément devrait être une brève description d'un changement particulier. Employer un verbe d'action et une justification au besoin. En lisant le journal, un programmeur devrait comprendre ce que le commit a modifié et pourquoi si le changement n'est pas évident. Si des éléments majeurs sont ajoutés ou retirer, indiquer le clairement avec les mots clefs les plus logique possible.
+Si un algorithme fondamentale vient d'être retiré et qu'un un plus tard un programmeur cherche le commit où cet algorithme a été retiré, il appréciera grandement de pouvoir faire une recherche (e.g: grep) à travers les journaux de travail.
+
 # Processus de travail: fork - pull request - merge
+
+L'équipe de développement emploi un processus commun et très bien supporté par github.
+
+* fork repository
+* pull request
+* merge
+
+À l'aide de github, fork le dépôt sur lequel vous avez besoin de travailler.
+Clonez ce dépôt sur votre poste.
+Effectuer vos changements: créer une branche basé sur dev, ajouter la fonctionnalité, etc.
+Push les changements sur votre fork.
+De retour sur le dépôt d'origine, e.g: RoboCupULaval/StrategyIA, initialisé un pull request à l'aide de github.
+Votre pull request devrait visé la branche dev du dépôt d'origine et votre branche dev de votre fork.
+Un membre de l'équipe code-review pourra à ce moment réviser vos changements, suggérer des modifications et finalement accepter le changement et procéder au merge.
+
+L'objectif central du processus est de distribué le développement et d'éviter de devoir donner les accès en écriture à tous les membres et collaborateurs du projet. Ceci impose aussi une révision de code minimale.
+Lorsque vous travaillez sur votre fork, vous pouvez très bien demander de l'aide à un autre développeur.
+Il pourra alors ajouter votre dépôt comme un remote et aller chercher votre branche. S'il a besoin de modifier des éléments pour vous aider, il pourra à ce moment procéder à un pull request de son dépôt vers le vôtre.
+Ceci est possible puisque avec git, il n'y a pas un dépôt qui détient la vérité absolue.
+
+Le fait que les dépôts de l'organisation sont centraux est purement une convention.
+
+Pour ajouter des remotes: `git remote add name url`.
+Par exemple, pour ajouter le dépôt central et récupérer facilement les changements: `git remote add upstream git@github.com:RoboCupULaval/StrategyIA.git`. Ceci permet ensuite de faire:
+
+* `git fetch upstream`
+* `git merge upstream/dev dev`
+
+Ce qui mettra à jour votre branche locale dev.
+
+# Support Waffle
+
+Par convention, lorsque vous merge un pull resquest pour fermer une issue, dans votre message de journal: close #issue. Ceci indiquera à waffle que l'issue est fermé et résolu à la satisfaction des développeurs. e.g: close #3 ...
+
+Aussi par convention, les branches de développement peuvent s'appeler simplement: #issue-shortname, e.g: #7-pathfinder. Puisque les numéros d'issues sont unique à travers un dépôt, vous devriez avoir des noms de branches unique et un peu significatif. Ceci donne de plus l'indication que de l'information utile est disponible sur le billet de l'issue dans le dépôt central. Si la branche est créée sur le dépôt central -- ce qui n'est pas recommandé, waffle assignera automatiquement l'issue de la catégorie _ready_ à la catégorie _in progress_. Autrement cette étape est effectuée manuellement pas un administrateur du dépôt.

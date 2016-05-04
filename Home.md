@@ -47,4 +47,5 @@ En date du 3 mai 2016
 
 # Anciens coordonnateurs
 
-* Julien B.
+* Julien B. (E2015-H2016)
+* Mathieu G. (A2014-H2015)

@@ -6,7 +6,7 @@ Un [tableau de bord](https://waffle.io/RoboCupULaval/Admin) des dépôts pertine
 
 Ce dépôt contient comme fichier les procès-verbaux des scrums de l'équipe IA, ainsi que les contres rendus des rencontres avec les membres de Beenox qui soutiennent le projet.
 
-# principaux dépôts
+# Principaux dépôts
 
 Le projet emploie 3 dépôts principalement:
 

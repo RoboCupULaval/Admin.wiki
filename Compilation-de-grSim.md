@@ -1,5 +1,7 @@
 L'article focus sur la compilation de grSim en linux. Une distribution Arch Linux est utilisée en exemple. TODO: soulever les différences avec Fedora et Debian. Pour windows, un distribuable est disponible à l'adresse suivante: [grSim](https://github.com/roboime/grSim/downloads).
 
+Il est recommandé d'avoir environ 2 Go d'espace libre et au moins 1 Go de RAM.
+
 # Outils de base
 
 Plusieurs outils sont nécessaire. Dans les distributions des familles Fedora et Debian (e.g: Ubuntu), certains paquets de développement utilise le suffixe _-dev_. Entre paranthèse, le nom de package sur Arch Linux.

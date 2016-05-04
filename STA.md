@@ -1,0 +1,1 @@
+Décrire le cadre STA, anciennement connu sous le nom de STP. Pointer vers le white paper du STP.

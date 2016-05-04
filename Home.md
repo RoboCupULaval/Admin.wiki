@@ -1,32 +1,32 @@
-Le dépôt d'administration sert à faire le suivit des tâches de la team-ia qui ne sont pas compléter en ajoutant du code ou de la documentation lié à du code.
+Le dépôt d'administration sert à faire le suivi des tâches de la team-ia qui ne sont pas accomplies en ajoutant du code ou de la documentation liée à du code.
 
-Le wiki de ce dépôt sert aussi de base de connaissance pour l'ensemble de l'équipe et du travail sur l'intelligence artificielle du projet Robocup de l'université Laval. L'emphase est mis sur les problématiques et resources utiles à la team-ia et aucune prétention n'est faite de représenter l'ensemble du projet RoboCup de l'université Laval.
+Le wiki de ce dépôt sert aussi de base de connaissance pour l'ensemble de l'équipe et du travail sur l'intelligence artificielle du projet Robocup de l'université Laval. L'accent est mis sur les problématiques et ressources utiles à la team-ia et aucune prétention n'est faite de représenter l'ensemble du projet Robocup de l'université Laval.
 
 Un [tableau de bord](https://waffle.io/RoboCupULaval/Admin) des dépôts pertinents (StrategyIA, RULEngine, Admin) est maintenu sur waffle.io
 
-Ce dépôt contient comme fichier les procès-verbaux des scrum de l'équipe IA, ainsi que les contres rendus des rencontres avec les membres de Beenox qui soutiennent le projet.
+Ce dépôt contient comme fichier les procès-verbaux des scrums de l'équipe IA, ainsi que les contres rendus des rencontres avec les membres de Beenox qui soutiennent le projet.
 
-# Principaux dépôts
+# principaux dépôts
 
-Le projet emploi 3 dépôts principalement:
+Le projet emploie 3 dépôts principalement:
 
 * Ce dépôt
 * Le dépôt contenant les stratégies et le cadre [[STA]]: [StrategyIA](https://github.com/RoboCupULaval/StrategyIA)
 * Le dépôt contenant le moteur de base de la simulation: [RULEngine](https://github.com/RoboCupULaval/RULEngine)
 
-Un fork de [grSim](https://github.com/RoboCupULaval/grSim) est aussi maintenu. Les autres dépôts sous l'organisation évoluent dans le temps et selon les besoins du moments.
+Un fork de [grSim](https://github.com/RoboCupULaval/grSim) est aussi maintenu. Les autres dépôts sous l'organisation évoluent dans le temps et selon les besoins du moment.
 
 # But du projet (perspective team-ia)
 
 L'équipe d'intelligence artificielle travaille à concevoir un programme apte à manipuler 6 robots physiques sur un terrain de 9 mètres par 6 mètres en opposition à une autre équipe de 6 robots. Cette dernière est aussi manipulée par une intelligence artificielle d'une équipe adverse.
 
-L'intelligence est de type _maître d'échec_. Les robots n'ont pas de systèmes embarqués et ne prennent pas de décisions individuelles. Seul leur locomotion est indépendante. Un système de vision _vue d'en haut_ (top-down view) est gérée par les organisateurs et commune aux deux équipes.
+L'intelligence est de type _maître d'échec_. Les robots n'ont pas de système embarqué et ne prennent pas de décisions individuelles. Seule leur locomotion est indépendante. Un système de vision _vue d'en haut_ (top-down view) est gérée par les organisateurs et commune aux deux équipes.
 
-# RoboCup: Université Laval
+# Robocup: Université Laval
 
-Le projet étudiant RoboCup à l'université Laval est associée avec la faculté des sciences et génies (FSG) et plusieurs bacs participent activement au projet: Génie Mécanique, Génie Électrique, Génie Informatique, Génie Logiciel et Informatique. Il ne s'agit pas d'une liste exhaustive 
+Le projet étudiant Robocup à l'université Laval est associée avec la faculté des sciences et génies (FSG) et plusieurs bacs participent activement au projet: Génie Mécanique, Génie Électrique, Génie Informatique, Génie Logiciel et Informatique. Il ne s'agit pas d'une liste exhaustive. 
 
-La team-ia est composé principalement d'étudiants en Génie Informatique, Génie Logiciel et d'Informatique. Elle est appelée à travailler en collaboration avec la team-embarqué qui s'occupe de recevoir les commandes de l'intelligence artificielle, de les transmettre aux robots et de programmer les microcontrôleurs des robots. 
+La team-ia est composée principalement d'étudiants en Génie Informatique, Génie Logiciel et d'Informatique. Elle est appelée à travailler en collaboration avec la team-embarqué qui s'occupe de recevoir les commandes de l'intelligence artificielle, de les transmettre aux robots et de programmer les microcontrôleurs des robots. 
 
 Une équipe d'intégration multidisciplinaire est aussi en cours de formation avec comme objectif principal de faire fonctionner l'ensemble du robot -- de l'aspect mécanique à l'aspect logique.
 

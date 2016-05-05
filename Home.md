@@ -20,7 +20,7 @@ Un fork de [grSim](https://github.com/RoboCupULaval/grSim) est aussi maintenu. L
 
 L'équipe d'intelligence artificielle travaille à concevoir un programme apte à manipuler 6 robots physiques sur un terrain de 2.8 mètres par 2.3 mètres en opposition à une autre équipe de 6 robots. Cette dernière est aussi manipulée par une intelligence artificielle d'une équipe adverse.
 
-L'intelligence est de type _maître d'échec_. Les robots n'ont pas de système embarqué et ne prennent pas de décisions individuelles. Seule leur locomotion est indépendante. Un système de vision _vue d'en haut_ (top-down view) est gérée par les organisateurs et commune aux deux équipes.
+L'intelligence est de type _maître d'échec_. Les robots n'ont pas de système embarqué et ne prennent pas de décisions individuelles. Seule leur locomotion est indépendante. Un système de vision _vue d'en haut_ (top-down view) est géré par les organisateurs et commun aux deux équipes.
 
 # Robocup: Université Laval
 

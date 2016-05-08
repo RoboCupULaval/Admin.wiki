@@ -35,6 +35,7 @@ Une équipe d'intégration multidisciplinaire est aussi en cours de formation av
 En date du 3 mai 2016
 
 * Coordonnateur: Alexandre G-C.
+* Étienne B.
 * David C.
 * Maxime G.
 * Ryma H.

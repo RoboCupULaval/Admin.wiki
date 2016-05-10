@@ -36,11 +36,11 @@
 
 8. **YUV Calibration**   
   Normalement, les manipulations précédentes ont déjà été sauvegardées sur l'ordinateur, il n'y a donc pas beaucoup de modifications à faire. Cependant, la présente section est à refaire **à chaque séance de travail**. La calibration des couleurs dépends très fortement de l'éclairage de la pièce, il n'est donc pas possible de faire une config stable.
-     -Sélection l'onglet YUV Calibration pour la caméra 0 (à droite de l'écran.)
-     -Le carré de couleur correspond à une couche de l'espace couleur que l'on peut configurer. La roulette de la souris permet de modifier la brightness des pixels.
-     -Il faut installer les patterns sur le terrain de façon à visualiser toutes les couleurs pertinentes, incluant la balle.
-     -Avec la souris, selectionner les pixels dans l'image de la caméra. Des X apparaissent sur les pixels sélectionnés. Idéalement, il faut éviter que les couleurs différents ne se chevauchent, et il faut éviter le centre (noir).
-     -Une fois les couleurs prêtes, aller dans l'onglet Camera 0/Blob finding et s'assurer que enable = True et sélectionner le min_blob_area.
+      -Sélection l'onglet YUV Calibration pour la caméra 0 (à droite de l'écran.)
+      -Le carré de couleur correspond à une couche de l'espace couleur que l'on peut configurer. La roulette de la souris permet de modifier la brightness des pixels.
+      -Il faut installer les patterns sur le terrain de façon à visualiser toutes les couleurs pertinentes, incluant la balle.
+      -Avec la souris, selectionner les pixels dans l'image de la caméra. Des X apparaissent sur les pixels sélectionnés. Idéalement, il faut éviter que les couleurs différents ne se chevauchent, et il faut éviter le centre (noir).
+      -Une fois les couleurs prêtes, aller dans l'onglet Camera 0/Blob finding et s'assurer que enable = True et sélectionner le min_blob_area.
 
 9. Camera Calibration
     -Sélectionner l'onglet Camera Calibration.

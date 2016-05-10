@@ -1,4 +1,3 @@
-# STA (Strategy Tactic Action)
 C'est une couche stratégique qui permet de créer des stratégies de jeu et de les appliquer sur les robots. Ce concept provient du [whitepaper STP](https://github.com/RoboCupULaval/Admin/blob/master/documentation/white_paper_stp.pdf) qui a été écris dans le cadre du domaine de recherche de la small-size league de la RoboCupSoccer afin de résoudre une partie des problèmes liés à la coopération multi-agents en environnement hautement dynamique.
 
 ## Description

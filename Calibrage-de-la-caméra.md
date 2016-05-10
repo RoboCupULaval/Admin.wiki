@@ -1,15 +1,15 @@
-Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logociel FlyCap. Simplement lancer un terminal et écrire "flycap". Quand l'image semble assez claire, fermer le programme.
+ Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logociel FlyCap. Simplement lancer un terminal et écrire "flycap". Quand l'image semble assez claire, fermer le programme.
 
 **Étapes pour calibrer la détection du terrain**
-1 Ouvrir SSL-Vision.
+1. Ouvrir SSL-Vision.
 
-2 S'assurer que la caméra est bien connectée au pc (Normalement, vous avez lancé FlyCap d'abord, donc cette étape est triviale.)
+2. S'assurer que la caméra est bien connectée au pc (Normalement, vous avez lancé FlyCap d'abord, donc cette étape est triviale.)
 
-3 Onglet Global/Network Output     
+3. Onglet Global/Network Output     
      -Multicast Adress : 224.5.23.2     
      -Multicast Port : 10002
 
-4 Onglet Camera 0/Image Capture/DC1394/Capture Setting    
+4. Onglet Camera 0/Image Capture/DC1394/Capture Setting    
      -framerate : 25     
      -Width : 1024     
      -Height : 768    
@@ -18,11 +18,11 @@ Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il f
      -Capture Mode : yuv411     
      -Capture Format : auto
 
-5 Onglet Camera 0/Image Capture/Capture Control     
+5. Onglet Camera 0/Image Capture/Capture Control     
      -Capture Module : DC 1394     
      -Appuyer sur "Start"
 
-6 Onglet Camera 0/Visualisation     
+6. Onglet Camera 0/Visualisation     
      -Enable : True
      -Image : True     
      -Greyscale : False
@@ -32,9 +32,9 @@ Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il f
      -Detected Edges : True     
      -Complete Edge Detection : False
 
-7 Normalement, les dimensions du terrain sont déjà aux bonnes valeurs. Si besoin est, les configurations se trouvent dans Global/Field Configuration.
+7. Normalement, les dimensions du terrain sont déjà aux bonnes valeurs. Si besoin est, les configurations se trouvent dans Global/Field Configuration.
 
-8 **YUV Calibration**   
+8. **YUV Calibration**   
   Normalement, les manipulations précédentes ont déjà été sauvegardées sur l'ordinateur, il n'y a donc pas beaucoup de modifications à faire. Cependant, la présente section est à refaire **à chaque séance de travail**. La calibration des couleurs dépends très fortement de l'éclairage de la pièce, il n'est donc pas possible de faire une config stable.
      -Sélection l'onglet YUV Calibration pour la caméra 0 (à droite de l'écran.)
      -Le carré de couleur correspond à une couche de l'espace couleur que l'on peut configurer. La roulette de la souris permet de modifier la brightness des pixels.
@@ -42,13 +42,13 @@ Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il f
      -Avec la souris, selectionner les pixels dans l'image de la caméra. Des X apparaissent sur les pixels sélectionnés. Idéalement, il faut éviter que les couleurs différents ne se chevauchent, et il faut éviter le centre (noir).
      -Une fois les couleurs prêtes, aller dans l'onglet Camera 0/Blob finding et s'assurer que enable = True et sélectionner le min_blob_area.
 
-9 Camera Calibration
+9. Camera Calibration
     -Sélectionner l'onglet Camera Calibration.
     -Inscrire la hauteur de la caméra.
     -Cliquer sur les carrés dans l'image et les glisser dans les coins du terrain.
     -Appuyer sur Do Initial Calibration.
     -S'assurer que les lignes générées par le logiciel sont alignées avec celles du terrain. La distortion permet d'ajuster de facon mineure, sinon il faut replacer les coins et refaire une Initial calibration.
 
-10 Modification des marqueurs dans l'onglet Team Config/Teams/Standard2010/Center Marker et Other Marker
+10. Modification des marqueurs dans l'onglet Team Config/Teams/Standard2010/Center Marker et Other Marker
     - Max Width : 50
     - Max Height : 3000

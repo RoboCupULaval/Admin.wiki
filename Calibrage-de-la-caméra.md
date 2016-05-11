@@ -21,6 +21,7 @@
 5. Onglet Camera 0/Image Capture/Capture Control     
      * Capture Module : DC 1394     
      * Appuyer sur "Start"
+     * Utiliser la roulette de la souris pour régler le niveau de zoom de l'affichage
 
 6. Onglet Camera 0/Visualisation     
      * Enable : True

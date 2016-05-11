@@ -1,4 +1,4 @@
- Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logociel FlyCap. Simplement lancer un terminal et écrire "flycap". Quand l'image semble assez claire, fermer le programme. Si l'image est complètement noire, il faut cliquer sur le 3e boutton à partir de la droite (crayon sur une feuille de papier) et mettre la valeur de l'iris au maximum. 
+ Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logociel FlyCap. Simplement lancer un terminal et écrire "flycap". Quand l'image semble assez claire, fermer le programme. Si l'image est complètement noire, il faut cliquer sur le 3e boutton à partir de la droite (crayon sur une feuille de papier) et mettre la valeur de l'iris au maximum. Par la suite, mettre toutes les options à "auto" permet d'avoir un bon point de départ pour la clarté de l'image.
 
 **Étapes pour calibrer la détection du terrain**
 1. Ouvrir SSL-Vision.

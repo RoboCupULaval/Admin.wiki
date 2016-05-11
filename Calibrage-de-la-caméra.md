@@ -1,5 +1,7 @@
  Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logociel FlyCap. Simplement lancer un terminal et écrire "flycap". Quand l'image semble assez claire, fermer le programme. Si l'image est complètement noire, il faut cliquer sur le 3e boutton à partir de la droite (crayon sur une feuille de papier) et mettre la valeur de l'iris au maximum. Par la suite, mettre toutes les options à "auto" permet d'avoir un bon point de départ pour la clarté de l'image.
 
+**Si les paramètres initiaux étaient complètement inutilisables : ** Cliquer sur "refresh" dans Camera0/Image Capture/Capture Control/Re-read params.
+
 **Étapes pour calibrer la détection du terrain**
 1. Ouvrir SSL-Vision.
 
@@ -46,10 +48,10 @@
 
 9. Camera Calibration
     * Sélectionner l'onglet Camera Calibration.
-    * Inscrire la hauteur de la caméra.
+    * Inscrire la hauteur de la caméra. Dans le 0108, la caméra est à une hauteur de ~2300mm.
     * Cliquer sur les carrés dans l'image et les glisser dans les coins du terrain.
     * Appuyer sur Do Initial Calibration.
-    * S'assurer que les lignes générées par le logiciel sont alignées avec celles du terrain. La distortion permet d'ajuster de facon mineure, sinon il faut replacer les coins et refaire une Initial calibration.
+    * S'assurer que les lignes générées par le logiciel sont alignées avec celles du terrain. La distortion permet d'ajuster de facon mineure, sinon il faut replacer les coins et refaire une Initial calibration. En règle générale, une légère incertitude est négligeable.
 
 10. Modification des marqueurs dans l'onglet Team Config/Teams/Standard2010/Center Marker et Other Marker
     * Max Width : 50

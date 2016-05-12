@@ -44,7 +44,9 @@ Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne
    * Sélection l'onglet YUV Calibration pour la caméra 0 (à droite de l'écran.)
    * Le carré de couleur correspond à une couche de l'espace couleur que l'on peut configurer. La roulette de la souris permet de modifier la brightness des pixels.
    * Il faut installer les patterns sur le terrain de façon à visualiser toutes les couleurs pertinentes, incluant la balle.
-   * Avec la souris, selectionner les pixels dans l'image de la caméra. Des X apparaissent sur les pixels sélectionnés. Idéalement, il faut éviter que les couleurs différents ne se chevauchent, et il faut éviter le centre (noir).
+   * Avec la souris, selectionner les pixels dans l'image de la caméra. Des X apparaissent sur les pixels sélectionnés. Idéalement, il faut éviter que les couleurs différentes ne se chevauchent, et il faut éviter le centre (noir).
+   * Pour chacune des couleurs, sélectionner l'onglet correspondant à droite, puis desiner (clic gauche) sur le carré de couleur à l'emplacement des X.
+   * Le boutton ressemblant à un graphe permet d'effacer les X du carré de couleur.
    * Une fois les couleurs prêtes, aller dans l'onglet Camera 0/Blob finding et s'assurer que enable = True et sélectionner le min_blob_area.
 
 9. Camera Calibration

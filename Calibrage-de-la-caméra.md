@@ -22,7 +22,7 @@
      * Utiliser la roulette de la souris pour régler le niveau de zoom de l'affichage
 
  Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logociel FlyCap. 
-Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne caméra et choisir "configure selected". Quand l'image semble assez claire, fermer le programme. Si l'image est complètement noire, il faut cliquer sur le 3e boutton à partir de la droite (crayon sur une feuille de papier) et mettre la valeur de l'iris au maximum. Par la suite, mettre toutes les options à "auto" permet d'avoir un bon point de départ pour la clarté de l'image.
+Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne caméra et choisir "configure selected". Quand l'image semble assez claire, fermer le programme. Si l'image est complètement noire, il faut cliquer sur le 3e boutton à partir de la droite (crayon sur une feuille de papier) et mettre la valeur de l'iris au maximum. Par la suite, mettre toutes les options à "auto" permet d'avoir un bon point de départ pour la clarté de l'image. Important : Shutter correspond à l'exposition. 
 
 **Si les paramètres initiaux étaient complètement inutilisables : ** Cliquer sur "refresh" dans Camera0/Image Capture/Capture Control/Re-read params.
 

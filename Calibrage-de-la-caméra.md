@@ -1,11 +1,9 @@
- Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logociel FlyCap. Simplement lancer un terminal et écrire "flycap". Quand l'image semble assez claire, fermer le programme. Si l'image est complètement noire, il faut cliquer sur le 3e boutton à partir de la droite (crayon sur une feuille de papier) et mettre la valeur de l'iris au maximum. Par la suite, mettre toutes les options à "auto" permet d'avoir un bon point de départ pour la clarté de l'image.
-
 **Si les paramètres initiaux étaient complètement inutilisables : ** Cliquer sur "refresh" dans Camera0/Image Capture/Capture Control/Re-read params.
 
 **Étapes pour calibrer la détection du terrain**
 1. Ouvrir SSL-Vision.
 
-2. S'assurer que la caméra est bien connectée au pc (Normalement, vous avez lancé FlyCap d'abord, donc cette étape est triviale.)
+2. S'assurer que la caméra est bien connectée au pc
 
 3. Onglet Global/Network Output     
      * Multicast Adress : 224.5.23.2     
@@ -24,6 +22,9 @@
      * Capture Module : DC 1394     
      * Appuyer sur "Start"
      * Utiliser la roulette de la souris pour régler le niveau de zoom de l'affichage
+
+ Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logociel FlyCap. 
+Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne caméra et choisir "configure selected". Quand l'image semble assez claire, fermer le programme. Si l'image est complètement noire, il faut cliquer sur le 3e boutton à partir de la droite (crayon sur une feuille de papier) et mettre la valeur de l'iris au maximum. Par la suite, mettre toutes les options à "auto" permet d'avoir un bon point de départ pour la clarté de l'image.
 
 6. Onglet Camera 0/Visualisation     
      * Enable : True

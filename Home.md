@@ -53,4 +53,4 @@ En date du 3 mai 2016
 
 # Réglements SSL Robocup
 
-[http://wiki.robocup.org/wiki/Small_Size_League SSL Laws]
+http://wiki.robocup.org/wiki/Small_Size_League

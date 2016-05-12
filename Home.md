@@ -50,3 +50,7 @@ En date du 3 mai 2016
 
 * Julien B. (E2015-H2016)
 * Mathieu G. (A2014-H2015)
+
+# Réglements SSL Robocup
+
+[http://wiki.robocup.org/wiki/Small_Size_League SSL Laws]

@@ -36,7 +36,7 @@ Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne
      * Detected Edges : True     
      * Complete Edge Detection : False
 
-7. Normalement, les dimensions du terrain sont déjà aux bonnes valeurs. Si besoin est, les configurations se trouvent dans Global/Field Configuration.
+7. Normalement, les dimensions du terrain sont déjà aux bonnes valeurs. Si besoin est, les configurations se trouvent dans Global/Field Configuration. (3.29m par 2.2m)
 
 8. **YUV Calibration**   
   Normalement, les manipulations précédentes ont déjà été sauvegardées sur l'ordinateur, il n'y a donc pas beaucoup de modifications à faire. Cependant, la présente section est à refaire **à chaque séance de travail**. La calibration des couleurs dépends très fortement de l'éclairage de la pièce, il n'est donc pas possible de faire une config stable.

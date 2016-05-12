@@ -1,5 +1,6 @@
 **Étapes pour calibrer la détection du terrain**
-1. Ouvrir SSL-Vision.
+
+1. Ouvrir SSL-Vision (écrire "robocup-vision" dans un terminal).
 
 2. S'assurer que la caméra est bien connectée au pc
 
@@ -22,7 +23,7 @@
      * Utiliser la roulette de la souris pour régler le niveau de zoom de l'affichage
 
  Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logociel FlyCap. 
-Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne caméra et choisir "configure selected". Quand l'image semble assez claire, fermer le programme. Si l'image est complètement noire, il faut cliquer sur le 3e boutton à partir de la droite (crayon sur une feuille de papier) et mettre la valeur de l'iris au maximum. Par la suite, mettre toutes les options à "auto" permet d'avoir un bon point de départ pour la clarté de l'image. Important : Shutter correspond à l'exposition. Si le centre des blobs de couleur est trop blanc, c'est la valeur à réduire.
+Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne caméra et choisir "configure selected". Quand l'image semble assez claire, fermer le programme. Si l'image est complètement noire, mettre la valeur de l'iris au maximum. Dansle cas où l'image est très différente de la réalité, mettre toutes les options à "auto" permet d'avoir un bon point de départ pour la clarté de l'image. Important : Shutter correspond à l'exposition. Si le centre des blobs de couleur est trop blanc, c'est la valeur à réduire.
 
 **Si les paramètres initiaux étaient complètement inutilisables : ** Cliquer sur "refresh" dans Camera0/Image Capture/Capture Control/Re-read params. Cela permet d'enregistrer les paramètre actuels de la caméra pour les prochains lancements du logiciel.
 
@@ -43,11 +44,12 @@ Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne
       
    * Sélection l'onglet YUV Calibration pour la caméra 0 (à droite de l'écran.)
    * Le carré de couleur correspond à une couche de l'espace couleur que l'on peut configurer. La roulette de la souris permet de modifier la brightness des pixels.
-   * Il faut installer les patterns sur le terrain de façon à visualiser toutes les couleurs pertinentes, incluant la balle.
+   * Il faut installer les patterns sur le terrain de façon à visualiser toutes les couleurs pertinentes, incluant la balle. 
    * Avec la souris, selectionner les pixels dans l'image de la caméra. Des X apparaissent sur les pixels sélectionnés. Idéalement, il faut éviter que les couleurs différentes ne se chevauchent, et il faut éviter le centre (noir).
-   * Pour chacune des couleurs, sélectionner l'onglet correspondant à droite, puis desiner (clic gauche) sur le carré de couleur à l'emplacement des X.
+   * Pour chacune des couleurs, sélectionner l'onglet correspondant à droite, puis dessiner (clic gauche) sur le carré de couleur à l'emplacement des X. La combinaison ctrl-clic gauche permet de dessiner plus largement, tandis que le clic droit permet de remplir une zone (fill). 
    * Le boutton ressemblant à un graphe permet d'effacer les X du carré de couleur.
-   * Une fois les couleurs prêtes, aller dans l'onglet Camera 0/Blob finding et s'assurer que enable = True et sélectionner le min_blob_area.
+   * Il est généralement nécéssaire de déplacer la balle et les patterns sur le terrain et de répéter ces opérations, dans le but que la détection des formes se fasse le plus précisément possible. Lorsque le logiciel détecte un blob de couleur, il encadre celui-ci d'un carré (utile pour valider que le robot est visible, même dans le coins du terrain.)
+   * Une fois les couleurs prêtes, aller dans l'onglet Camera 0/Blob finding et s'assurer que enable = True.
 
 9. Camera Calibration
     * Sélectionner l'onglet Camera Calibration.

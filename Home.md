@@ -11,7 +11,7 @@ Ce dépôt contient comme fichier les procès-verbaux des scrums de l'équipe IA
 Le projet emploie 3 dépôts principalement:
 
 * Ce dépôt
-* Le dépôt contenant les stratégies et le cadre [[STA]]: [StrategyIA](https://github.com/RoboCupULaval/StrategyIA)
+* Le dépôt contenant les stratégies et le cadre [STA](https://github.com/RoboCupULaval/Admin/wiki/STA-%28Strategy-Tactic-Action%29): [StrategyIA](https://github.com/RoboCupULaval/StrategyIA)
 * Le dépôt contenant le moteur de base de la simulation: [RULEngine](https://github.com/RoboCupULaval/RULEngine)
 
 Un fork de [grSim](https://github.com/RoboCupULaval/grSim) est aussi maintenu. Les autres dépôts sous l'organisation évoluent dans le temps et selon les besoins du moment.

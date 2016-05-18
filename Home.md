@@ -60,6 +60,12 @@ En date du 3 mai 2016
 * Julien B. (E2015-H2016)
 * Mathieu G. (A2014-H2015)
 
+
+# Équipes canadiennes connues
+
+* British Colombia University: [Thunderbots](http://ubcthunderbots.ca/) (https://www.facebook.com/ubcthunderbots)
+
+
 # Réglements SSL Robocup
 
 http://wiki.robocup.org/wiki/Small_Size_League

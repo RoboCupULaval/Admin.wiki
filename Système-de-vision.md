@@ -26,7 +26,7 @@ Ces couleurs sont assignées au hasard et l'IA doit pouvoir fonctionner peu impo
 
 ## Identification des robots
 
-Les couleurs _vert_ et _mauve_ servent à former des combinaisons pour identifier le numéro du robot d'une équipe.
+Les couleurs _vert_ et _rose_ servent à former des combinaisons pour identifier le numéro du robot d'une équipe.
 Ces combinaisons sont fournies au logiciel à l'aide d'une image qui les identifient en ordre.
 Elles sont donc à la discrétion de chaque équipe.
 
@@ -44,4 +44,4 @@ Les paquets sont envoyés par UDP à l'adresse de multicast: **224.5.23.2** sur 
 
 # Voir aussi
 
-[https://github.com/RoboCup-SSL/ssl-vision/wiki]
+https://github.com/RoboCup-SSL/ssl-vision/wiki

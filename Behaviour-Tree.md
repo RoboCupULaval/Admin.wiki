@@ -22,17 +22,17 @@ Les deux premiers informent leur parent que leur opération est un succès ou un
 
 ##Composite 
 
-Un nœud composite est un nœud qui peut un ou plusieurs enfants. Ce nœud traite ses enfants en séquence et retournent Succès ou Echec à son parent selon l’échec ou le succès de ses enfants. 
+Un nœud composite est un nœud qui peut avoir un ou plusieurs enfants. Ce nœud traite ses enfants en séquence et retourne Succès ou Echec à son parent selon l’échec ou le succès de ses enfants. 
 	
 On retrouve principalement deux types de nœuds composites : La séquence et le sélecteur.
 
 ###La séquence : 
 
-Une séquence visite chaque enfant dans un ordre précis. Si un seul enfant échoue, la séquence retourne Échec et si tous les enfants sont des succès, alors la séquence retourne un Succès. Les séquences permettent de réaliser une liste d’action dans un ordre précis ou de tester une liste de condition avant de réaliser une action précise.
+Une séquence visite chaque enfant dans un ordre précis. Si un seul enfant échoue, la séquence retourne Échec et si tous les enfants sont des succès, alors la séquence retourne un Succès. Les séquences permettent de réaliser une liste d’action dans un ordre précis ou de tester une liste de conditions avant de réaliser une action précise.
 
 Par exemple,
 
-Pour réaliser une série d’action dans un ordre précis :
+Pour réaliser une série d’actions dans un ordre précis :
 
 ![](http://outforafight.files.wordpress.com/2014/07/image03.png)
 
@@ -43,7 +43,6 @@ Pour tester des conditions :
 ###Le sélecteur :
 
 Un sélecteur visite chaque enfant dans un ordre précis. Le sélecteur va retourner Succès dès qu’un enfant est un succès et ne pas évaluer le reste de la liste.
-
 
 Ces deux outils permettent d’évaluer différents chemins d’actions dans un ordre de priorité du plus favorable au moins favorable et de retourner Succès.
 
@@ -63,7 +62,7 @@ Il retourne toujours Succès, qu'importe le résultat de son enfant.
 
 ###Le répéteur : 
 
-Il va répéter le noeud de son enfant chaque fois qu'il retourne un résultat. On peut aussi utiliser ce décorateur pour répéter un nombre de cycles déterminé.
+Il va répéter le noeud de son enfant chaque fois qu'il retourne un résultat. On peut aussi utiliser ce décorateur pour répéter l'action de l'enfant un nombre de cycles déterminé.
 
 ###Le répéteur jusqu'à l'échec : 
 
@@ -72,4 +71,3 @@ Comme un répéteur, mais il arrête lorsque son enfant retourne Échec.
 ##Les feuilles
 
 Elles sont les effets qui affectent le robot ou les actions que celui-ci doit réaliser. Une feuille ne peut pas posséder d'enfant.
-

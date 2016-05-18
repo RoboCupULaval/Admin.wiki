@@ -16,6 +16,13 @@ Le projet emploie 3 dépôts principalement:
 
 Un fork de [grSim](https://github.com/RoboCupULaval/grSim) est aussi maintenu. Les autres dépôts sous l'organisation évoluent dans le temps et selon les besoins du moment.
 
+# Procédures
+
+Deux procédures sont importantes pour permettre le fonctionnement des robots lors des séances d'intégrations:
+
+* [Calibrer la caméra](https://github.com/RoboCupULaval/Admin/wiki/HOW-TO:-Calibrage-de-la-cam%C3%A9ra)
+* [Démarrer l'IA](https://github.com/RoboCupULaval/Admin/wiki/HOW-TO:-D%C3%A9marrer-l'IA)
+
 # But du projet (perspective team-ia)
 
 L'équipe d'intelligence artificielle travaille à concevoir un programme apte à manipuler 6 robots physiques sur un terrain de 9 mètres par 6 mètres en opposition à une autre équipe de 6 robots. Cette dernière est aussi manipulée par une intelligence artificielle d'une équipe adverse.

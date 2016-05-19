@@ -4,11 +4,11 @@
 
 2. S'assurer que la caméra est bien connectée au pc
 
-3. Onglet Global/Network Output     
+3. Menu arborescent Global/Network Output     
      * Multicast Adress : 224.5.23.2     
      * Multicast Port : 10002
 
-4. Onglet Camera 0/Image Capture/DC1394/Capture Setting    
+4. Menu arborescent Camera 0/Image Capture/DC1394/Capture Setting    
      * framerate : 25     
      * Width : 1024     
      * Height : 768    
@@ -17,17 +17,17 @@
      * Capture Mode : yuv411     
      * Capture Format : auto
 
-5. Onglet Camera 0/Image Capture/Capture Control     
+5. Menu arborescent Camera 0/Image Capture/Capture Control     
      * Capture Module : DC 1394     
      * Appuyer sur "Start"
      * Utiliser la roulette de la souris pour régler le niveau de zoom de l'affichage
 
- Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logociel FlyCap. 
-Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne caméra et choisir "configure selected". Quand l'image semble assez claire, fermer le programme. Si l'image est complètement noire, mettre la valeur de l'iris au maximum. Dansle cas où l'image est très différente de la réalité, mettre toutes les options à "auto" permet d'avoir un bon point de départ pour la clarté de l'image. Important : Shutter correspond à l'exposition. Si le centre des blobs de couleur est trop blanc, c'est la valeur à réduire.
+ Pour calibrer les paramètre de base de la caméra (gain, zoom, focus, etc) il faut utiliser le logiciel FlyCap. 
+Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne caméra et choisir "configure selected". Quand l'image visible sur le programme de robocup vision (lancé en 1) semble assez claire, fermer le programme. Si l'image est complètement noire, mettre la valeur de l'iris au maximum. Dans le cas où l'image est très différente de la réalité, mettre toutes les options à "auto" permet d'avoir un bon point de départ pour la clarté de l'image. Important : Shutter correspond à l'exposition. Si le centre des blobs de couleur est trop blanc, c'est la valeur à réduire.
 
 **Si les paramètres initiaux étaient complètement inutilisables : ** Cliquer sur "refresh" dans Camera0/Image Capture/Capture Control/Re-read params. Cela permet d'enregistrer les paramètre actuels de la caméra pour les prochains lancements du logiciel.
 
-6. Onglet Camera 0/Visualisation     
+6. Menu arborescent Camera 0/Visualisation     
      * Enable : True
      * Image : True     
      * Greyscale : False
@@ -52,12 +52,17 @@ Simplement lancer un second terminal et écrire "flycap". Sélectionner la bonne
    * Une fois les couleurs prêtes, aller dans l'onglet Camera 0/Blob finding et s'assurer que enable = True.
 
 9. Camera Calibration
-    * Sélectionner l'onglet Camera Calibration.
+    * Sélectionner l'onglet Camera Calibration à droite de l'écran.
     * Inscrire la hauteur de la caméra. Dans le 0108, la caméra est à une hauteur de ~2300mm.
     * Cliquer sur les carrés dans l'image et les glisser dans les coins du terrain.
     * Appuyer sur Do Initial Calibration.
     * S'assurer que les lignes générées par le logiciel sont alignées avec celles du terrain. La distortion permet d'ajuster de facon mineure, sinon il faut replacer les coins et refaire une Initial calibration. En règle générale, une légère incertitude est négligeable.
 
-10. Modification des marqueurs dans l'onglet Team Config/Teams/Standard2010/Center Marker et Other Marker
+10. Modification des marqueurs dans le menu arborescent Team Config/Teams/Standard2010/Center Marker et Other Marker
     * Max Width : 50
     * Max Height : 3000
+
+
+## Troubleshooting
+
+Aucun robot n'est détecté : Valider que l'équipe robocup est bien setté à la bonne couleur dans le menu arborescent de l'équipe.

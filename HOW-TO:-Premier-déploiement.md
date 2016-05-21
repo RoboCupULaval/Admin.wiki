@@ -6,7 +6,7 @@ La team-ia n'impose pas d'environnement de développement standardisé. Il est s
 
 Le projet actuellement est écrit en Python 3. La distribution [Anaconda](https://www.continuum.io/downloads) est suggérée.
 
-Comme éditeur de texte, [PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux) est un bon choix. Au Au minimum, notepad++ peut faire le travail. Si un IDE est souhaité, il existe des modules d'intégration pour Eclipse.
+Comme éditeur de texte, [PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux) est un bon choix. Au minimum, notepad++ peut faire le travail. Si un IDE est souhaité, il existe des modules d'intégration pour Eclipse.
 
 Git est utilisé pour le versionnement du code source. Les interfaces graphiques font un excellent travail, cependant la documentation réfère aux commandes directement.
 

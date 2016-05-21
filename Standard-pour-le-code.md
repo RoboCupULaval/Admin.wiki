@@ -26,6 +26,6 @@ Un individu qui procède à une lecture de code doit être capable de comprendre
 
 # Tests unitaires
 
-L'ensemble des fonctions et des modules doit être accompagné de ses tests unitaires.
+L'ensemble du code doit être couvert par des tests unitaires.
 L'objectif est une couverture de **90 %**.
 Les tests unitaires doivent au minimum stresser les entrées et sorties courantes d'une fonction.

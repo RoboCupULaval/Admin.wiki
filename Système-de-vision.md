@@ -9,7 +9,7 @@ Le terrain de 9 mètres par 6 mètres est divisé en quatre cadrans identiques.
 Une caméra accroché à un support visualise chaque cadran.
 Les caméras sont de type _FireWire_, malgré qu'un pilote usb est supporté par le logiciel.
 Les **4** caméras visualisent et communiquent en simultanée.
-L'ordre n'est **aucunement** garantie et il est de la responsabilité de chaque équipe de discriminer les transitions de cadrans.
+L'ordre n'est **aucunement** garantie et il est de la responsabilité de chaque équipe de discriminer les transitions de cadrans. De même, la gestion des doublons provoqués par la détection d'un robot par plus d'une caméra est aussi à la discrétion des équipes.
 
 
 # Patron de couleurs

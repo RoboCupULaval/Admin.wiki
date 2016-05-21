@@ -44,6 +44,7 @@ Il faut le mettre à jour. _(n'effectuer pas cette étape si le code a été tes
 # Démarrer le UI de débogage
 
 _(en date du 20 mai 2016: L'application graphique ne fonctionne pas, sauter cette section)_
+
 Lancer l'application en effectuant la commande:
 
 `python3 Application.py`

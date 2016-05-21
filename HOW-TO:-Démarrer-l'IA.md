@@ -71,4 +71,4 @@ Le terminal devrait maintenant affiché des messages de _log_ concernant l'état
 
 * L'IA indique que le robot X n'est pas détecté?
   Assurez-vous que le système de vision a bien été lancé.
-  Si c'est le cas, validez que le patron de couleurs pour chaque robot est bien identifié et qu'il n'y a pas de bruit.
+  Si c'est le cas, validez que le patron de couleurs pour chaque robot est bien identifié et qu'il n'y a pas de bruit. Noter que pour le moment, le jaune doit être identifié comme du bleu parce que l'IA considère être l'équipe bleu en tout temps.

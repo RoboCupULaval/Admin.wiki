@@ -32,7 +32,7 @@ Dans la ligne de commande, accéder au dossier du dépôt de VarTypes.
 
 Dans la ligne de commande, accéder au dossier du dépôt de protobuf.
 
-`$ ./autogen`
+`$ ./autogen.sh`
 `$ ./configure`
 `$ make`
 `$ sudo make install`

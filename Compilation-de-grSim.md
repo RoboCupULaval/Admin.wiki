@@ -10,6 +10,7 @@ Plusieurs outils sont nécessaires. Dans les distributions des familles Fedora e
 * qt4-dev (e.g: qt4)
 * opengl (e.g: mesa)
 * ode
+* boost
 * automake
 * unzip
 
@@ -17,7 +18,7 @@ Si possible, privilégier le package de votre distribution pour lib VarTypes, au
 
 # Récupération des sources de grSim, protobuf et de VarTypes
 
-Le projet maintient un fork de [grSim](https://github.com/RoboCupULaval/grSim) et les sources de lib VarTypes sont disponible dans le dépôt suivant: [VarTypes](https://github.com/roboime/vartypes). Le [dépôt de protobuf](https://github.com/google/protobuf)
+Le projet maintient un fork de [grSim](https://github.com/RoboCupULaval/grSim) et les sources de lib VarTypes sont disponible dans le dépôt suivant: [VarTypes](https://github.com/szi/vartypes). Le [dépôt de protobuf](https://github.com/google/protobuf)
 Cloner les dépôts.
 
 # Compilation de lib VarTypes

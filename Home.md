@@ -4,6 +4,10 @@ Le wiki de ce dépôt sert aussi de base de connaissance pour l'ensemble de l'é
 
 Un [tableau de bord](https://waffle.io/RoboCupULaval/Admin) des dépôts pertinents (StrategyIA, RULEngine, Admin) est maintenu sur waffle.io
 
+Une intégration avec [drone.io](https://drone.io/) est en place ([StrategyIA](https://drone.io/github.com/RoboCupULaval/StrategyIA) et [RULEngine](https://drone.io/github.com/RoboCupULaval/RULEngine)).
+Celle-ci permet d'exécuter automatiquement les tests unitaires, de valider le pourcentage de couverture des tests et de générer la documentation des API (docstrings).
+Pour vous faire ajouter sur la liste de notification, contactez le coordonateur.
+
 Ce dépôt contient comme fichier les procès-verbaux des scrums de l'équipe IA, ainsi que les contres rendus des rencontres avec les membres de Beenox qui soutiennent le projet.
 
 Les diverses systèmes sont décris [[ici|Systèmes-et-personnes-ressources]].

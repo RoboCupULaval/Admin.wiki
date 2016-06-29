@@ -71,3 +71,39 @@ Comme un répéteur, mais il arrête lorsque son enfant retourne Échec.
 ##Les feuilles
 
 Elles sont les effets qui affectent le robot ou les actions que celui-ci doit réaliser. Une feuille ne peut pas posséder d'enfant.
+
+## Élement nécessaire à une tâche (LeafTask) : 
+
+Les tâches doivent obligatoirement hériter de la classe LeafTask, qui elle hérite de la classe Task. La classe LeafTask appelle le TaskController et l'Info-Manager. 
+
+Chaque tâche doit posséder quatre fonctions : 
+
+####start() : 
+
+Début de la tâche
+
+###check_condition() : 
+Utilisée pour vérifier si la tâche respecte les conditions nécessaires à son exécution.
+
+####exec() : 
+Exécution de la tâche. Il est nécessaire de spécifier, selon les conditions, si la tâche est un succès (task_controller.finish_with_success() ) ou un échec ( task_controller.finish_with_failure() ).
+
+####end() : 
+
+Fin de la tâche
+
+###Exemple : 
+
+![](http://i.imgur.com/AyPFA2k.png)
+
+##Créer et exécuter un BehaviorTree : 
+
+###Création d'un BehaviorTree : 
+
+Pour créer un behaviorTree, il faut tout d'abord créer les différents Sélecteur et Séquences de notre arbre. Puis, il faut créer un TaskController pour notre Séquence/Sélecteur principal. Finalement, il suffit d'ajouter les sous-tâches (feuilles) à nos Séquences/Sélecteurs et de construire l'arbre en ajoutant ces éléments dans l'ordre voulu. Voir exemple pour voir une simple implémentation d'une Séquence contenant un Sélecteur contenant deux feuilles et une Séquence de deux feuilles.
+
+###Exécution du BehaviorTree :
+
+Pour exécuter le behaviortree, il faut commencer (task.start()) la tâche principale, puis l'exécuter jusqu'à ce qu'elle soit achever (done). Finalement, on doit la terminer (task.end()). 
+
+###Exemple : ![](http://i.imgur.com/RIjYwUU.png)

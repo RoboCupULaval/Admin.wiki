@@ -6,7 +6,7 @@
 
 3. Menu arborescent Global/Network Output     
      * Multicast Adress : 224.5.23.2     
-     * Multicast Port : 10002
+     * Multicast Port : 10020
 
 4. Menu arborescent Camera 0/Image Capture/DC1394/Capture Setting    
      * framerate : 25     

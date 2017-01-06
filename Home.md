@@ -47,19 +47,25 @@ Une équipe d'intégration multidisciplinaire est aussi en cours de formation av
 
 # Membres actifs
 
-En date du 3 mai 2016
+En date du 6 décembre 2017
 
 * Coordonnateur: Alexandre G-C.
 * Étienne B.
-* David C.
 * Maxime G.
-* Ryma H.
-* Félix P.
+* Charles H.
 * Maxime M.
 * Alexandra M.
+* Martin
+
+
+# Anciens membres
+
 * Julien M.
 * Hypolyte T.
 * Yassine Z.
+* Ryma H.
+* Félix P.
+* David C.
 
 # Anciens coordonnateurs
 
